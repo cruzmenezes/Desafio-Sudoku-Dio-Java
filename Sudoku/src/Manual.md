@@ -1,0 +1,3 @@
+# 🧠 Como explicar isso para o usuário (simples)
+
+Este programa cria um jogo de Sudoku com interface gráfica. O tabuleiro é uma grade de 9×9. Os números iniciais são fixos (azuis) e não podem ser alterados. O usuário pode preencher os espaços vazios digitando números de 1 a 9. Se quiser, pode clicar em ‘Resolver’ para o computador completar automaticamente. Se quiser apagar tudo e começar de novo, clique em ‘Limpar’. Tudo foi feito em Java com a biblioteca Swing.
